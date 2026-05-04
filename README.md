@@ -10,6 +10,12 @@
 uv sync
 ```
 
+## Источники данных
+
+- CPU Rank: https://www.cpubenchmark.net/cpu-list/all
+- GPU Rank: https://www.videocardbenchmark.net/gpu_list.php
+- Ozon & Wb: https://chromewebstore.google.com/detail/market-ninja-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0-%D0%B8/kplkdiajcfmgalajncepldhihbhkninm?hl=en
+
 ## Использование
 
 ```bash
